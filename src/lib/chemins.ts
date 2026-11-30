@@ -6,7 +6,7 @@ export const url = (chemin = '/') => {
   const avecBarre = /\.[a-z0-9]+$/i.test(p) || p.endsWith('/') ? p : p + '/';
   return BASE + (avecBarre.startsWith('/') ? avecBarre : '/' + avecBarre) + (ancre ? '#' + ancre : '');
 };
-export const SITE = 'https://charlusminus.github.io';
+export const SITE = 'https://paktiz.github.io';
 export const absolu = (chemin: string) => SITE + url(chemin);
 export const EN_LIGNE = import.meta.env.PUBLIC_EN_LIGNE === 'oui';
 export const euro = (n: number | null | undefined) =>

@@ -8,7 +8,7 @@ function liensInternes() {
   return (arbre) => visite(arbre);
 }
 export default defineConfig({
-  site: 'https://charlusminus.github.io',
+  site: 'https://paktiz.github.io',
   base: BASE,
   markdown: { remarkPlugins: [liensInternes] },
   trailingSlash: 'always',

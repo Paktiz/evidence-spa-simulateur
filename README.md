@@ -29,4 +29,4 @@ Les données ont déjà la forme des futurs documents Sanity (`produit`, `régla
 
 ## Déploiement
 Sources sur `main` ; `scripts/deployer.sh` construit et publie `dist/` sur la branche `dev`, servie par GitHub Pages
-(https://charlusminus.github.io/evidence-spa-simulateur/). Tant que rien n'est en ligne chez le client, publication directe.
+(https://paktiz.github.io/evidence-spa-simulateur/). Tant que rien n'est en ligne chez le client, publication directe.
