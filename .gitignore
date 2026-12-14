@@ -4,3 +4,22 @@ dist/
 .astro/
 src/assets/produits/
 src/assets/_ancien-catalogue/
+
+# Secrets : jamais committés (dépôt public)
+.env
+.env.*
+!.env.example
+*.secret
+*.secret.*
+*.key
+*.pem
+credentials*.json
+.mcp.json
+.claude/settings.local.json
+
+# OS et éditeurs
+.DS_Store
+**/.DS_Store
+Thumbs.db
+.vscode/
+.idea/
